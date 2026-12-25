@@ -1,5 +1,6 @@
 # Hamsterdino - monitoring aktivity domaciho krecka s webovym rozhranim
-
+serial COMx : 115200 baud rate
+Git remote: https://github.com/archimedes2002/Hamsterdino
 
 
 ## Getting started
